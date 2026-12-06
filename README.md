@@ -25,13 +25,11 @@ Standard accounting ledgers make this even harder: they quietly overstate projec
 | **Blind Final Cost Projections (Estimate at Completion / EAC)** | Consolidates **booked costs to date + site accruals + remaining Cost to Complete (CTC)** into a package-level **EAC forecast** | Walk into project reviews with confident, data-backed forecasts of final job profitability months before completion | 
 | **Reports That Sit in Folders With Zero Action** | Auto-flags **high-value unresolved variations and red-alert margin drift packages** inside a prioritized action register | Finish your analysis with clear, practical next steps for claim substantiation, procurement freezes, or payment checks | 
 
-## Spreadsheet Preview
+## Free Google Sheets Copy (Alternative Access)
 
-Want to inspect the layout, dashboard, and formula structure before downloading your free copy? Preview the workbook directly in Google Sheets:
+This workbook is **100% free**. If checking out through the store is not convenient for you, simply leave your **email address** and the **repository name (`construction-cvr-accruals-excel-template`)** in our [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions), and we will send you a **free Google Sheets download link within 24 hours**.
 
-[**View Live Spreadsheet Preview on Google Sheets**](https://docs.google.com/spreadsheets/d/1pfwowsXch8fIxNKtaFR8Fk72LO1sItNC/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
-
-> **Note on Compatibility:** Google Sheets may display occasional `#NAME?` errors or formula warnings due to dynamic-array differences between Google Sheets and Microsoft Excel. These are preview-only artifacts and do not occur in the actual Excel file. For full automated calculations, [download the free `.xlsx` workbook here](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README) and open it in Microsoft Excel.
+> **Compatibility Note:** The Google Sheets copy is generated from the master `.xlsx` workbook and may render some modern dynamic-array functions (`LET`, spilling ranges) differently. For full formula support, download it as `.xlsx` and open it in Microsoft Excel 365 / 2021+.
 
 ## Who This Construction CVR Excel Template Is Built For
 
