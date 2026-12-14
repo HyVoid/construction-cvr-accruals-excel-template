@@ -987,3 +987,11 @@ Built to put senior-level analytical power into practical, cost-friendly Excel t
 This project is licensed under the **Apache License 2.0**.
 
 See the [LICENSE](LICENSE) file for details.
+
+## Questions, Feedback & Product Updates
+
+- **Ideas:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Bug reports:** [Open the bug report form](https://github.com/HyVoid/construction-cvr-accruals-excel-template/issues/new?template=bug-report.yml)
+
+Please use synthetic or adequately de-identified examples in public issues and discussions.
