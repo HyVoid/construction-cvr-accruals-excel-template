@@ -974,9 +974,9 @@ Looking to simplify more commercial, project, or operational workflows without e
 
 * [Construction Project Management Excel](https://github.com/HyVoid/construction-project-management) — Integrate budgets, change orders, progress billing, and cash flow into a single construction project control framework.
 
-* [Residential BOQ Template](https://github.com/HyVoid/residential-boq-template) — Estimate residential construction costs from BOQ takeoffs and rates while tracking approved budgets against actual spending.
+* [Residential BOQ Template](https://github.com/HyVoid/Residential-Construction-Estimating) — Estimate residential construction costs from BOQ takeoffs and rates while tracking approved budgets against actual spending.
 
-* [Tunnel Drill and Blast Cost Estimation BOQ Engine](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel) — Estimate drill-and-blast tunnel excavation, drilling, blasting, support, equipment, and labour requirements into a complete project cost and BOQ.
+* [Tunnel Drill and Blast Cost Estimation BOQ Engine](https://github.com/HyVoid/tunnel-cost-estimating) — Estimate drill-and-blast tunnel excavation, drilling, blasting, support, equipment, and labour requirements into a complete project cost and BOQ.
 
 * [DIN 743 Shaft Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations) — Apply DIN 743 shaft calculation standards to engineering design decisions.
 
