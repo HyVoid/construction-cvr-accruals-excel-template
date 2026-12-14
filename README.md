@@ -970,9 +970,9 @@ Looking to simplify more commercial, project, or operational workflows without e
 
 * [Construction Estimating](https://github.com/HyVoid/construction-estimating) — Standardize construction tender estimating and transform completed estimates into reusable cost libraries.
 
-* [AIA Construction Estimating Cost Tracking Workbook](https://github.com/HyVoid/aia-construction-cost-tracker-excel) — Compare construction estimates against actual costs throughout project delivery using AIA-standard formats.
+* [AIA Construction Estimating Cost Tracking Workbook](https://github.com/HyVoid/AIA-Construction-Estimating) — Compare construction estimates against actual costs throughout project delivery using AIA-standard formats.
 
-* [Construction Project Management Excel](https://github.com/HyVoid/construction-project-management-excel) — Integrate budgets, change orders, progress billing, and cash flow into a single construction project control framework.
+* [Construction Project Management Excel](https://github.com/HyVoid/construction-project-management) — Integrate budgets, change orders, progress billing, and cash flow into a single construction project control framework.
 
 * [Residential BOQ Template](https://github.com/HyVoid/residential-boq-template) — Estimate residential construction costs from BOQ takeoffs and rates while tracking approved budgets against actual spending.
 
