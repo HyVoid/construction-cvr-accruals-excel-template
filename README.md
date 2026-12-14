@@ -1,191 +1,187 @@
-# Free Construction Monthly Cost Value Reconciliation (CVR) & Accruals Excel Template — WIP, Variation Risk & EAC Forecasting Tool
+# Construction Monthly Cost Value Reconciliation (CVR) & Accruals Excel Template (WIP, Variation Risk & EAC Forecasting)
 
-**Deliver senior-level month-end cost reviews in minutes—without enterprise software bills or years of commercial control training.** This **100% free (\$0+ Pay What You Want), full-featured, and actively maintained** monthly **Construction Cost Value Reconciliation (CVR) and Site Accruals Excel template** turns complex commercial finance logic into a simple, ready-to-use spreadsheet. Built for growing SMB contractors, rising Quantity Surveyors (QS), and hands-on project managers who need clear, defensible answers on certified value, unbilled site liabilities, disputed variations, and Estimate at Completion (EAC)—right out of the box.
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Access: Free Early Access ($0+ PWYW)](https://img.shields.io/badge/Access-Free%20Early%20Access%20($0%2B)-217346.svg)](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README)
+![Platform: Browser Trial + Excel 365 / 2024](https://img.shields.io/badge/Platform-Browser%20Trial%20%2B%20Excel%20365%20%2F%202024-2251FF.svg)
 
-> ### Get Started in Seconds — Full-Featured & 100% Free (\$0+ Pay What You Want)
->
-> * **Option 1 — Download the Complete Local Excel Workbook (Free · \$0+ PWYW · Actively Updated):** [Get the Full Monthly Construction CVR & Accruals Excel Template on Theseus Workshop](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README) — enter **`$0`** to download the full, unlocked 7-tab `.xlsx` workbook completely free (or pay what you want to support our work). No crippled demo, no locked features, no SaaS subscriptions—just a reusable, continuously maintained offline Excel tool you own locally.
->
-> * **Option 2 — Try the Logic Instantly in Your Browser (No Signup Required):** [Launch the Free Online Monthly CVR & Accruals Web Calculator](https://hyvoid.github.io/construction-cvr-accruals-excel-template/) to run a quick single-scenario test before downloading the full multi-package Excel toolkit.
+A **Free Early Access (`$0+` Pay What You Want) Monthly Construction Cost Value Reconciliation (CVR) and Site Accruals Excel Workbook (`.xlsx`)** built for SMB contractors, Quantity Surveyors (QS), project managers, site engineers, and project accountants. It reconciles certified interim valuations, evidence-weighted pending variations, booked accounts-payable (AP) ledger costs, unbilled site accruals, and remaining Cost to Complete (CTC) to calculate package-level **Estimate at Completion (EAC)**, forecast margin drift, and prioritized commercial control actions inside one offline workbook.
 
-## Why This Free Template Exists (Senior Industry Logic, Built for Everyday Teams)
+> **Early Access Free Release (`$0+` Pay What You Want):** The full, unlocked 7-worksheet Excel workbook is currently available completely free during Early Access—enter **`$0`** on the store page to download it locally (or optionally contribute what you want to support development). Because this is an Early Access release, real-world QS and project feedback directly informs upcoming refinements.
 
-You don't need a Fortune 500 finance department—or a bloated \$10,000/year ERP subscription—to run disciplined project cost control. Yet in small and midsize teams, rising QS staff, site engineers, and practical managers are routinely asked to make tough commercial calls without mature systems or heavy technical support.
+**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/construction-cvr-accruals-excel-template/) — Explore a representative single-scenario CVR and accruals workflow in your browser to see how variation weighting, site accruals, and EAC interact. This browser trial demonstrates the problem-solving logic; it does not include the full seven-worksheet Excel architecture, multi-package consolidation, or prioritized claims and procurement control sheets.
 
-Standard accounting ledgers make this even harder: they quietly overstate project profit because site costs happen weeks before supplier invoices arrive.
+**Use the Excel workbench (Free Early Access):** [Get the Monthly Construction CVR & Accruals Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README) — Enter `$0` to download the complete offline `.xlsx` file, paste your project ledgers and QS valuation schedules locally, and archive monthly CVR packs across multiple projects.
 
-**We built this workbook to turn senior commercial-control expertise into an easy, plug-and-play tool anyone can run on day one.** Instead of fighting broken `SUMIFS` sheets or paying for complex software features you will never touch, just paste your numbers, catch hidden profit leaks in minutes, and enjoy the confidence of handing leadership a clean, boardroom-ready review.
+---
 
-| Construction Cost Control Pain Point | What This Free CVR Excel Template Calculates Automatically | Immediate Win for You & Your Team | 
-| ----- | ----- | ----- | 
-| **Inflated Book Profit vs. True Forecast Profit (WIP Overstatement)** | Reconciles accounting ledger profit against **certified value, accrued costs, and remaining Cost to Complete (CTC)** | Separate real margin from artificial profit caused by late invoices—so you look prepared and never get blindsided at final account | 
-| **Missing Unbilled Site Liabilities (Construction Accruals Gap)** | Captures **unbilled plant/equipment hire, site labor hours, materials on site, and subcontractor valuation variances** before invoices arrive | Deliver clean, defensible month-end cost numbers that reflect real site reality instead of lagging accounts payable | 
-| **Overstated Change-Order & Variation Revenue Risk** | Applies **evidence-based confidence weightings** to submitted, disputed, and unapproved variations instead of counting 100% face value | Stop shaky claims from inflating Work in Progress (WIP) revenue and know exactly which claims need evidence right now | 
-| **Hidden Subcontract Package Margin Fade (Margin Drift)** | Compares **original commercial target margin vs. current forecast margin** across every individual trade and subcontract package | Catch bleeding trade packages early—before profitable trades mask losses inside a misleading project total | 
-| **Blind Final Cost Projections (Estimate at Completion / EAC)** | Consolidates **booked costs to date + site accruals + remaining Cost to Complete (CTC)** into a package-level **EAC forecast** | Walk into project reviews with confident, data-backed forecasts of final job profitability months before completion | 
-| **Reports That Sit in Folders With Zero Action** | Auto-flags **high-value unresolved variations and red-alert margin drift packages** inside a prioritized action register | Finish your analysis with clear, practical next steps for claim substantiation, procurement freezes, or payment checks | 
+## Browser Demo vs. Excel Workbook at a Glance
 
-## Free Google Sheets Copy (Alternative Access)
+The **Browser Demo** (hosted via GitHub Pages) is a lightweight trial experience designed to walk through single-scenario CVR math before you download the spreadsheet. The **Excel Workbook (`.xlsx`)** is the complete, free Early Access offline tool structured across seven interconnected worksheets (`00_Global Parameters` through `06_Claims & Procurement Control Orders`).
 
-This workbook is **100% free**. If checking out through the store is not convenient for you, simply leave your **email address** and the **repository name (`construction-cvr-accruals-excel-template`)** in our [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions), and we will send you a **free Google Sheets download link within 24 hours**.
+| Capability / Component | Browser Demo (Trial Experience) | Excel Workbook (`.xlsx` — Free Early Access) |
+| :--- | :--- | :--- |
+| **Best For** | Testing how accruals, variation weighting, and CTC affect forecast margin on one scenario | Running recurring monthly CVR closes across active multi-package construction projects |
+| **Access & Format** | Free browser walkthrough (no installation or signup required) | Complete local Microsoft Excel `.xlsx` workbook (free `$0+` Pay What You Want via [Theseus Workshop](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README)) |
+| **Privacy & Offline Use** | Runs in a web browser; use synthetic test figures only | Runs fully offline on your local computer; subcontract values, margins, and claims stay in your own files |
+| **Save & Monthly Period Archiving** | Session-based trial only; resets on reload | Save dated local snapshots every month across unlimited projects |
+| **Centralized Cut-Off & Risk Rules** | Representative preset parameters | Dedicated `00_Global Parameters` sheet governing cut-off date, A/B/C variation weights, drift alerts, and accrual thresholds |
+| **Multi-Package Consolidation** | Single scenario only | Dynamic `04_Package CVR Engine` consolidating all trade packages automatically by package code (default up to 5,000 source rows, extendable) |
+| **Cut-Off Filtered Inputs (`01`–`03`)** | Manual single-package entry | Dedicated paste zones for `01_Value & Variation Register`, `02_Booked Cost Ledger`, and `03_Site Accruals & CTC` |
+| **Profit Reality & Margin Drift Dashboard** | Summary output only | Dedicated `05_Profit Reality & Margin Drift Dashboard` comparing book vs. CVR profit, accrual health, and ranked drift exceptions |
+| **Claims & Procurement Control Orders** | — | Dedicated `06_Claims & Procurement Control Orders` listing high-value unsubstantiated claims and red-alert packages |
+| **Formula Transparency & Macro-Free Design** | Fixed web interface | Inspectable native modern Excel formulas (`UNIQUE`, `TOCOL`, `CHOOSECOLS`, `FILTER`, `SORT`, `LET`, `XLOOKUP`, `SUMIFS`); zero VBA macros |
 
-> **Compatibility Note:** The Google Sheets copy is generated from the master `.xlsx` workbook and may render some modern dynamic-array functions (`LET`, spilling ranges) differently. For full formula support, download it as `.xlsx` and open it in Microsoft Excel 365 / 2021+.
+*Alternative Access Note: If store checkout is inconvenient, you can request access instructions through [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) (please avoid posting personal email addresses or confidential project details in public threads). Note that importing the workbook into Google Sheets may render certain modern dynamic-array functions (`TOCOL`, `CHOOSECOLS`, `LET`) differently—open the `.xlsx` file in Microsoft Excel for full functionality.*
 
-## Who This Construction CVR Excel Template Is Built For
+---
 
-Great business decisions shouldn't require a massive software budget or a 10-year commercial management background. This workbook is built for **practical, results-driven people in SMBs and growing project teams** who want to get big things done with simple, affordable tools:
+## What It Helps You Track
 
-* **Early-Career & Rising Quantity Surveyors (QS) — *QS CVR Excel Template*:** Stepping into monthly valuation reviews without a senior mentor standing over your shoulder? Run structured, error-free reconciliations right away and hand your manager a sharp CVR pack you can be proud of.
+Standard accounting ledgers track processed invoices rather than physical site progress, which routinely overstates monthly profit until late supplier bills and disputed variations hit final account. This workbook resolves six recurring **commercial control and QS reporting** bottlenecks:
 
-* **Hands-On Project Managers & Site Engineers — *Construction Project Cost Control Spreadsheet*:** Need to explain package-level Cost to Complete (CTC), unbilled site accruals, and margin erosion in plain English—without building complex financial models or waiting on head office? Paste your data and see the truth immediately.
+| User Question / Cost Control Pain Point | What the Workbook Handles | Result or Decision Supported |
+| :--- | :--- | :--- |
+| **Is our accounting profit hiding unbilled site costs (WIP overstatement)?** | Reconciles financially reported profit against cut-off-aligned certified value, unbilled site accruals, and remaining Cost to Complete (CTC). | Separates real forecast profit from artificial book profit caused by lagging accounts payable (AP). |
+| **How much unbilled site liability is missing from this month's ledger?** | Captures unbilled equipment/plant hire, unsettled site labor hours, and QS-approved subcontract valuation variances in `03_Site Accruals & CTC`. | Brings real site liabilities into month-end cost totals immediately rather than waiting weeks for invoices. |
+| **Are disputed or weakly evidenced variations inflating our revenue?** | Discounts pending change orders by configurable evidence tiers (`A`, `B`, `C`) in `01_Value & Variation Register` instead of booking $100\%$ face value. | Prevents shaky claims from inflating forecast WIP revenue and flags high-value claims needing substantiation. |
+| **Which individual subcontract packages are losing margin behind project totals?** | Compares original baseline target margin against current forecast CVR margin per trade package in `04_Package CVR Engine`. | Exposes **package-level margin drift** before profitable trades mask MEP, civil, facade, or fit-out blowouts. |
+| **What will each trade package actually cost by completion (EAC)?** | Combines cut-off valid booked costs, site accruals, and remaining CTC into a package-level **Estimate at Completion (EAC)**. | Grounds monthly reviews in projected final job profitability while there is still time to intervene. |
+| **Which claims and over-budget packages need action this week?** | Filters high-value non-Level-A variations and red-alert drift packages automatically into `06_Claims & Procurement Control Orders`. | Converts monthly variance metrics into concrete commercial follow-ups for claim evidence and cost reviews. |
 
-* **Small-to-Midsize Contractors & Business Owners — *Simple, Cost-Friendly Alternative to Construction ERP*:** Get clear package-level visibility across residential, fit-out, civil, facade, and MEP projects—without paying steep recurring fees for heavy platforms like Procore, Coins, or CMiC packed with features your team will never use.
+---
 
-* **Project Accountants & Cost Controllers — *Construction Accruals & WIP Excel Tracker*:** Bridge the timing gap between booked AP/general ledger numbers and physical site progress to assemble cleaner month-end accrual schedules and WIP reviews in a fraction of the time.
+## Quick Start Workflow
 
-* **Subcontract & Procurement Coordinators — *Subcontractor Exposure & Payment Control Tracker*:** Spot trades trending over budget early enough to trigger sensible procurement reviews, back-charge checks, and payment controls before cash walks out the door.
+The workbook uses a one-directional commercial pipeline—**Global Parameters -> Cut-Off Filtered Inputs -> Package CVR Engine -> Management Dashboard & Control Orders**—so you can run monthly closes in four steps:
 
-## Real-World Scenarios: When This Plug-and-Play Workbook Saves the Day
+### Step 1: Set Monthly Cut-Off & Commercial Rules (`00_Global Parameters`)
+Open `00_Global Parameters` and configure your 11 centralized assumptions (`C4:C14`): currency symbol, monthly **cut-off date**, comparison financial variation recognition factor, Level A / B / C variation confidence factors (illustrative defaults: $85\%$, $50\%$, $10\%$), yellow and red margin-drift thresholds ($-3.0\%$ / $-5.0\%$), accrual warning threshold ($15.0\%$), claim follow-up threshold (`100,000`), and project target gross margin ($12.0\%$).
 
-1. **Stepping Up for a High-Stakes Month-End Review:** Leadership asks for the real project margin before subcontractor invoices arrive—and you want to walk in with a clean, professional reconciliation pack in minutes instead of guessing or pulling an all-nighter.
+### Step 2: Paste Valuation, Booked Ledger & Site Accrual Records (`01`–`03`)
+Paste values from your QS registers and accounting exports into the three input sheets without overwriting calculated columns:
+- **`01_Value & Variation Register`:** Package codes, names, subcontractors, baseline revenue/cost, certified interim valuations with certification dates, and pending variation amounts with evidence levels (`A`, `B`, or `C`).
+- **`02_Booked Cost Ledger`:** Financial ledger transactions including both posting date and **business actual occurrence date** (cut-off filtering relies on business actual date).
+- **`03_Site Accruals & CTC`:** Unbilled equipment hire, unsettled labor, QS subcontract valuation differences, and remaining Cost to Complete (CTC) estimates dated to the reporting cut-off.
 
-2. **Juggling Multiple Trade Packages Without an ERP (MEP, Civil, Fit-Out, Facade):** When 10 to 50+ subcontract packages run at once and a single slipping trade could quietly erase your entire project profit.
+### Step 3: Review Automated Package Reconciliation (`04_Package CVR Engine`)
+Open `04_Package CVR Engine`. Dynamic arrays extract every unique package code automatically and compute baseline target margin, comparison financial revenue vs. risk-adjusted CVR revenue, booked cost, accruals, actual incurred cost, CTC, **EAC**, forecast profit, forecast margin, margin drift (percentage points), and control status (`NORMAL`, `YELLOW ALERT - MARGIN DECLINE`, or `RED ALERT - FREEZE PROCUREMENT`).
 
-3. **Projects Loaded With Unagreed Variations:** When pending change orders make up a huge chunk of expected revenue, and you need a straightforward, objective framework to separate real entitlement from wishful thinking.
+### Step 4: Inspect Profit Reality & Execute Commercial Actions (`05` & `06`)
+- Open **`05_Profit Reality & Margin Drift Dashboard`** to inspect total book profit vs. forecast CVR profit, the reconciliation adjustment gap, accrual-to-incurred health ratio, project gross margin status, and the sorted non-normal package exception matrix.
+- Open **`06_Claims & Procurement Control Orders`** to review high-value claims lacking Level A evidence alongside red-alert packages flagged for commercial, procurement, and payment review. Save a dated local workbook copy for each reporting month.
 
-4. **Graduating From Messy Ad-Hoc Spreadsheets:** When basic invoice logs can no longer answer hard business questions, and you want a repeatable, no-fuss monthly CVR workflow anyone on the team can operate immediately.
+> **Browser Demo vs. Full Excel Scope:** You can test a simplified single-package version of Steps 1–3 in the [Interactive Browser Trial Experience](https://hyvoid.github.io/construction-cvr-accruals-excel-template/). Multi-package consolidation, cut-off date filtering across three ledgers, ranked exception matrices, and `06_Claims & Procurement Control Orders` require the free Early Access [Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README).
 
-## Quick Start Workflow: From Raw Data to Clear Decisions in 4 Simple Steps
+---
 
-Commercial cost reconciliation looks intimidating on paper, which is why so many lean teams put it off until cash flow hurts. **In this Excel workbook, every lookup rule, risk-weighting formula, and dashboard summary is already wired and self-updating.** No complex setup, no dragging formulas down—just paste your numbers and act on the results.
+## The Business Logic & Methodology
 
-### Step 1: Set Your Monthly Rules Once (`00_Global Parameters`)
+### The Industry Logic Behind Construction CVR & Accruals (and 4 Costly Blind Spots)
 
-Open `00_Global Parameters` (or test the flow first in the [Free Online Web Calculator](https://hyvoid.github.io/construction-cvr-accruals-excel-template/)). Enter your monthly **cut-off date**, currency symbol, variation confidence percentages, and margin-drift alert thresholds. Adjust any rule anytime without touching a single formula.
+> **Core Principle:** Project profit must be measured using **reasonably supportable revenue** and the **full expected cost required to complete the entire scope**—locked to a single monthly cut-off date, never just the invoices processed in accounts payable so far.
 
-### Step 2: Copy-Paste Your Site & Ledger Data (`01`–`03` Input Tabs)
+Construction contractors and project teams frequently discover job losses in the final two months of a project because traditional ledger reporting suffers from four structural blind spots:
 
-Drop your existing spreadsheets or accounting exports straight into three clean input tabs:
+#### 1. The "Invoice Lag Illusion" Blind Spot (Invoiced Cost vs. Incurred Cost)
+- **What happens in practice:** *Illustrative example:* A subcontract package reports $1{,}000{,}000$ in certified revenue against $700{,}000$ in booked AP costs, displaying $300{,}000$ in apparent profit.
+- **Why the common approach fails:** Site labor, plant hire, and completed subcontract work occur weeks before vendor invoices are approved and posted. If $180{,}000$ of unbilled site liabilities already exist at cut-off, actual incurred cost is $880{,}000$—reducing incurred profit to $120{,}000$ before remaining work is even counted.
+- **The consequence:** Bleeding trade packages look healthy on the monthly P&L until late invoices wipe out project cash.
+- **How this workbook addresses it:** `03_Site Accruals & CTC` and `04_Package CVR Engine` aggregate cut-off-valid booked costs and operational site accruals into **Actual Incurred Cost**:
+  $$\text{Actual Incurred Cost} = \text{Booked Cost} + \text{Site Accruals}$$
 
-* `01_Value & Variation Register` — original package contract values, certified interim valuations, and pending variations with evidence status (`A`, `B`, or `C`).
+#### 2. The "100% Claim Trap" Blind Spot (Face-Value Variations)
+- **What happens in practice:** A project submits $200{,}000$ in pending change orders and counts $100\%$ of face value as revenue despite partial evidence or active dispute.
+- **Why the common approach fails:** A submitted variation is not guaranteed recoverable entitlement. Under an illustrative Level B evidence rating ($50\%$ confidence factor), only $100{,}000$ is reflected in the risk-adjusted forecast.
+- **The consequence:** Uncertain claims inflate Work in Progress (WIP) revenue mid-project and trigger sharp write-downs at final account.
+- **How this workbook addresses it:** `01_Value & Variation Register` weights every pending variation by configurable evidence tier (`A`, `B`, or `C`) while keeping the comparison financial recognition factor separate so the revenue gap stays transparent:
+  $$\text{Risk-Adjusted Variation} = \text{Submitted Variation Amount} \times \text{Confidence Factor}$$
 
-* `02_Booked Cost Ledger` — AP / ledger cost transactions recorded up to the cut-off date.
+#### 3. The "Sunk Cost Only" Blind Spot (Ignoring Remaining Cost to Complete)
+- **What happens in practice:** *Illustrative example:* Against $1{,}000{,}000$ in risk-adjusted revenue, booked costs are $600{,}000$ and accruals are $100{,}000$ ($700{,}000$ incurred), leaving $300{,}000$ of apparent margin—yet $250{,}000$ of work remains to finish the package.
+- **Why the common approach fails:** Evaluating costs incurred to date ignores the remaining expenditure needed to reach practical completion. Adding $250{,}000$ of Cost to Complete (CTC) raises **Estimate at Completion (EAC)** to $950{,}000$, cutting true forecast profit to $50{,}000$.
+- **The consequence:** Teams postpone commercial intervention because to-date spend appears below budget.
+- **How this workbook addresses it:** `04_Package CVR Engine` calculates package-level EAC directly:
+  $$\text{EAC} = \text{Booked Cost} + \text{Site Accruals} + \text{Remaining CTC}$$
 
-* `03_Site Accruals & CTC` — unbilled equipment hire, site labor, subcontractor valuation variances, and estimated remaining Cost to Complete (CTC).
+#### 4. The "Portfolio Averaging" Blind Spot (Project Totals Masking Losing Trades)
+- **What happens in practice:** Management reviews a single consolidated project gross margin, where a $+15\%$ gain on concrete hides a $-25\%$ overrun on MEP or facade subcontracting.
+- **Why the common approach fails:** Aggregate job totals conceal package-level margin fade until the losing trade is already built and commercial leverage over payments or procurement is gone.
+- **The consequence:** Cost overruns compound silently across monthly payment cycles.
+- **How this workbook addresses it:** `04_Package CVR Engine` computes **Margin Drift** ($\text{Forecast CVR Margin} - \text{Baseline Target Margin}$) per package, ranking all non-normal packages on `05_Profit Reality & Margin Drift Dashboard` and routing red alerts to `06_Claims & Procurement Control Orders`.
 
-### Step 3: Let the Engine Reconcile Every Trade Automatically (`04_Package CVR Engine`)
+### Why Understanding CVR Is Easy — But Applying It Yourself Breaks Down
 
-Open `04_Package CVR Engine`. The workbook automatically matches every package code across all input tabs and calculates **risk-adjusted revenue, actual incurred cost, Estimate at Completion (EAC), forecast profit, forecast margin %, margin drift, and alert status**—with zero manual formula editing.
+Individually, adding accruals and CTC to booked cost is simple arithmetic. Running a clean monthly CVR across 10 to 50+ trade packages inside an ad-hoc spreadsheet breaks down because six operational controls must stay synchronized simultaneously:
 
-### Step 4: Spot Profit Leaks & Take Action (`05` Dashboard & `06` Control Orders)
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Single Monthly Cut-Off Enforcement** | Mixing invoices posted in early November with October valuations and mid-month site accruals corrupts monthly margin comparisons. | Filters certified valuations, booked costs (by business actual date), accruals, and CTC dynamically against one `00_Global Parameters!$C$5` cut-off date. |
+| **Package-Code Aggregation Across 3 Ledgers** | Adding a new subcontract package forces manually inserting rows, updating `SUMIFS` ranges across multiple tabs, and fixing broken links. | Extracts unique package codes dynamically via `=UNIQUE(TOCOL(...))` in `04_Package CVR Engine`, pulling revenue, ledger costs, accruals, and CTC automatically. |
+| **Comparing Book Reality vs. CVR Reality** | Overwriting reported revenue with risk-adjusted revenue hides *why* commercial forecasts differ from accounting reports during finance reviews. | Computes both Financially Reported Profit and Forecast CVR Profit side by side, quantifying the exact adjustment gap on `05_Profit Reality & Margin Drift Dashboard`. |
+| **Dynamic Threshold & Alert Governance** | Hard-coding variation weights ($85\%/50\%/10\%$) and drift triggers ($-3\%/-5\%$) inside individual rows makes policy changes slow and error-prone. | Centralizes all 11 parameters in `00_Global Parameters!C4:C14` so threshold updates cascade across CVR statuses, dashboard diagnostics, and control orders immediately. |
+| **Converting Exceptions into Action Lists** | Highlighting red cells inside a 40-package table still leaves QS and procurement leads manually copying claims and red-alert trades into meeting agendas. | Uses `FILTER()` and `CHOOSECOLS()` in `06_Claims & Procurement Control Orders` to extract high-value unsubstantiated claims and red-alert packages automatically. |
+| **Text-Formatted Exports & Spill Hygiene** | Pasting ERP exports containing text-formatted dates or numbers breaks date comparisons (`<= Cut-off`) silently or triggers `#VALUE!` / `#SPILL!` errors. | Documents explicit input validation rules and troubleshooting checks for cut-off dates, paste-values discipline, and unobstructed dynamic spill ranges. |
 
-* Open `05_Profit Reality & Margin Drift Dashboard` to compare book profit vs. true forecast profit at a glance and immediately isolate your worst-performing trade packages.
+### Traditional Ledger Reporting & Manual Spreadsheets vs. This Workbook
 
-* Open `06_Claims & Procurement Control Orders` to get an instant prioritized checklist of high-value variations needing evidence follow-up and red-alert packages needing procurement or payment controls.
+An experienced Quantity Surveyor can assemble a CVR pack manually each month given enough time. The practical difference is repeatability, cut-off discipline, and immediate exception visibility:
 
-## Web Calculator vs. Full Local Excel Workbook (Both 100% Free)
+| Real-World Challenge | Traditional Ledger & Ad-Hoc Spreadsheets | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **AP Invoice Lag & Site Accruals** | Month-end P&L overstates profit because unbilled plant, labor, and subcontract variances have not hit AP yet. | Captures unbilled site liabilities explicitly in `03_Site Accruals & CTC` and monitors the accrual-to-incurred ratio against `00_Global Parameters!$C$12`. |
+| **Disputed Change Orders & WIP** | Submitted variations are booked at $100\%$ face value or adjusted inconsistently in off-sheet notes. | Applies centralized A/B/C evidence confidence tiers while isolating high-value claims lacking Level A support. |
+| **Package-Level EAC & Drift Tracking** | Consolidated project summaries mask individual trade losses and ignore remaining Cost to Complete. | Evaluates EAC, forecast margin, and percentage-point margin drift per trade package automatically. |
+| **Turning Monthly Reviews into Action** | Static CVR tables sit in folders without prioritized follow-up lists for claims or procurement controls. | Generates prioritized claim follow-up and red-alert review instructions in `06_Claims & Procurement Control Orders`—while leaving contractual entitlement, payment notices, and formal procurement freezes firmly under your team's legal and commercial governance. |
 
-The browser calculator is built for a 30-second test drive. When you are ready to run real monthly commercial control on live projects, grab the complete, unlocked local Excel workbook for free:
+---
 
-| Feature | Free Online Web Calculator | Full Local Excel Workbook (**Free · \$0+ Pay What You Want**) | 
-| ----- | ----- | ----- | 
-| **Best For** | Quick single-scenario sandbox testing | Real monthly reporting across active multi-package projects | 
-| **Multi-Package Consolidation** | Single scenario only | Unlimited trade packages (auto-matched by package code) | 
-| **Copy-Paste Raw Exports** | Manual entry | Direct copy-paste from accounting & QS spreadsheets | 
-| **Executive Dashboard & Action Orders** | Summary output only | Full 7-tab system: CVR Engine + Profit Dashboard + Control Orders | 
-| **Reusable Every Month & Actively Updated** | Resets on reload | Save locally, reuse across unlimited projects, and receive ongoing updates | 
-| **Financial Data Privacy** | Browser session | **100% offline local file**—sensitive margins and rates never touch the cloud | 
+## Who Uses It & Supported Scenarios
 
-> **Ready to get senior-level margin clarity without paying for bloated software?**
-> [**Download the Complete Monthly Construction CVR & Accruals Excel Workbook — Free (\$0+ Pay What You Want)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README)
-> *Enter `$0` to download the full workbook completely free, or pay what you want to support our mission of building simple, affordable Excel decision tools.*
+### Intended Users
 
-## The Business Logic: 3 Hidden Profit Blind Spots This Workbook Exposes
+- **Early-Career & Rising Quantity Surveyors (QS):** Run structured monthly package-level valuations, variation risk adjustments, and EAC reconciliations without building complex spreadsheet engines from scratch.
+- **Project Managers & Site Engineers:** Connect unbilled site liabilities and remaining Cost to Complete (CTC) directly to package margins in clear commercial terms.
+- **Small-to-Midsize Contractors & Owners:** Gain structured trade-package visibility across residential, commercial fit-out, civil, facade, and MEP projects without adopting heavyweight enterprise construction ERP suites.
+- **Project Accountants & Cost Controllers:** Bridge the timing gap between accounts-payable general ledger postings and physical site progress at a single monthly cut-off.
+- **Subcontract & Procurement Coordinators:** Identify packages drifting below target margin early enough to trigger commercial cost reviews, valuation verifications, and payment checks.
 
-Many project teams—especially lean contractors and managers without formal accounting backgrounds—only discover a job is losing money in the final two months. That happens because standard financial reports suffer from **three structural blind spots**:
+### Supported Scenarios
 
-1. **The Invoice Lag Illusion (Unbilled Liability Blind Spot):** Accounting ledgers only record costs after invoices are approved and entered. On an active job site, plant hire, labor, and subcontract work happen weeks earlier. Relying purely on booked costs makes a bleeding package look profitable until late bills wipe out your cash.
+- **Multi-Package Month-End CVR Closes:** Reconciling 10 to 50+ subcontract packages across civil, structural, MEP, facade, and interior fit-out scopes.
+- **Variation-Heavy Commercial Projects:** Separating Level A substantiated claims from Level B/C disputed or weakly evidenced change orders before reporting project margin.
+- **Graduating from Basic Invoice Logs:** Moving from ad-hoc cost trackers to a repeatable monthly CVR and accruals cadence with auditable cut-off controls.
 
-2. **The 100% Claim Trap (Optimistic Variation Blind Spot):** Submitting a \$100,000 change order does not mean the client will certify $100,000. Counting disputed or weakly documented variations at full face value inflates reported revenue today and causes painful write-downs at final account.
+### Scope Boundaries & Limitations
 
-3. **The Portfolio Averaging Blind Spot:** Looking only at total project margin hides package-level failure. A +15% margin on concrete can easily mask a -25% blowout on MEP or facade subcontracting until the work is already built and your commercial leverage is gone.
+This workbook is an **offline monthly package-level CVR, accruals, and EAC decision-support workbook** in Microsoft Excel (currently offered as a **Free Early Access** release). Out of the box, it is **not** intended as:
 
-### How This Framework Fixes Them
+- A transactional construction ERP, statutory accounting ledger, or formal IFRS 15 / ASC 606 revenue-recognition engine (confidence factors are configurable management assumptions, not statutory accounting standards or contractual approval probabilities).
+- A legal entitlement determination or automated contractual suspension/payment-withholding notice (instructions generated in `06_Claims & Procurement Control Orders` are internal management prompts that must be verified against subcontract terms, local construction payment legislation, and internal approval authority).
+- A multi-user concurrent database (avoid simultaneous editing of dynamic spill areas during monthly close; a controlled single-editor workflow is recommended).
+- **Excel Compatibility & Row Scale:** Relies on modern Excel dynamic-array and array-shaping functions (`UNIQUE`, `TOCOL`, `CHOOSECOLS`, `FILTER`, `SORT`, `LET`, `XLOOKUP`, `SUMIFS`). Requires **Microsoft 365**, **Excel 2024**, or **Excel for the Web** (or a compatible WPS version supporting `TOCOL` and `CHOOSECOLS`). Excel 2016, Excel 2019, and **perpetual Excel 2021** (which does not natively support `TOCOL` or `CHOOSECOLS`) are not compatible. Default source ranges cover up to **5,000 rows** per input sheet (administrators can extend ranges; recommended routine volume is below **50,000 rows** per table).
 
-The model enforces one simple, practical commercial rule: **measure project profit using reasonably supportable revenue and the full cost required to finish the entire scope—never just the invoices processed so far.**
+---
 
-* **Cut-Off Date Alignment:** Locks revenue certifications, ledger costs, and site accruals to one monthly cut-off date so timing mismatches cannot distort profit.
+## Technical Details
 
-* **Evidence-Weighted Variation Valuation:** Discounts pending change orders by their actual approval and evidence tier (`A`, `B`, `C`), preventing uncertain claims from inflating forecast profit.
+<details>
+<summary>For technical reviewers, quantity surveyors, and Excel practitioners — expand for architecture, worked scenario, formula reference, validation rules, operating procedure, and troubleshooting.</summary>
 
-* **Site Accrual Recognition:** Pulls incurred-but-unbilled equipment, labor, and subcontractor liabilities into the monthly report immediately.
+### Workbook Architecture (7 Worksheets Across 4 Layers)
 
-* **Estimate at Completion (EAC) Forecasting:** Combines booked costs, site accruals, and remaining Cost to Complete (CTC) to project final package cost while there is still time to act.
-
-* **Package-Level Margin Drift Alerts:** Benchmarks current forecast margin against the original target margin for every trade package, flagging margin fade immediately.
-
-* **Exception-to-Action Control Register:** Turns raw variances into clear commercial tasks—claim substantiation, variation negotiation, and procurement/payment checks.
-
-## Comparison: Traditional Ledger Reporting vs. Automated CVR Excel Workflow
-
-| Construction Cost Control Failure Mode | Traditional Ledger & Manual Spreadsheets (High Margin-Fade Risk) | This Free Monthly CVR & Accruals Excel Workflow | 
-| ----- | ----- | ----- | 
-| **AP Invoice Lag & Unbilled Liabilities** | Month-end P&L overstates profit because site plant hire, labor, and subcontract work have not hit accounts payable yet | Unbilled plant, labor, and subcontract valuation variances are systematically captured as **monthly site accruals** | 
-| **Disputed Change Orders & Variations** | Submitted claims are booked at 100% face value, creating inflated WIP revenue and surprise final-account write-offs | Pending variations are **risk-adjusted by evidence tier**, separating recoverable revenue from claim exposure | 
-| **Mismatched Cut-Off Dates** | Valuations, subcontractor certificates, and ledger postings span different dates, distorting monthly commercial margin | All revenue, booked costs, and site accruals are locked to a **single monthly cut-off date** | 
-| **Ignoring Remaining Cost to Complete (CTC)** | Teams review sunk costs to date without quantifying the cash still needed to finish remaining scope | **Package-level EAC** combines booked costs, site accruals, and remaining CTC to forecast true profit at completion | 
-| **Project Totals Masking Losing Trades** | Consolidated project profit hides severe cost overruns inside individual MEP, civil, or fit-out packages | Automated **package-level margin drift tracking** flags individual trades slipping below original target margins | 
-| **Passive Reports Without Follow-Up** | Monthly reports sit untouched while overdue claims lose evidence and over-budget trades keep getting paid | High-risk variations and red-alert packages automatically populate **Claims & Procurement Control Orders** | 
-
-## Why This Full Workbook Is Free (And Actively Maintained)
-
-Most "free templates" online are either half-baked spreadsheets or stripped-down demos designed to lock you into an expensive monthly subscription. **We take the opposite approach.**
-
-This CVR & Accruals workbook is **100% complete, fully unlocked, and continuously updated at `$0+` (Pay What You Want)** because we want to earn your long-term trust the honest way—by putting genuinely useful, senior-level industry workflows into your hands first.
-
-Try it on your real month-end close. Feel the relief and satisfaction of solving a messy commercial problem cleanly in Excel, without spending thousands on enterprise software. If it earns a permanent spot in your workflow, you will know exactly what kind of practical quality to expect whenever you need another decision toolkit from **Theseus Workshop**.
-
-## About Theseus Workshop — Practical, Cost-Friendly Excel Toolkits for Everyday Business Decisions
-
-**Theseus Workshop** exists for one clear purpose: **turning specialized, senior-level industry expertise into simple, affordable Excel tools that everyday SMB teams and rising professionals can use immediately.**
-
-We believe small and midsize businesses should never have to pay steep recurring fees for bloated enterprise software packed with features they don't need. Every toolkit in our workshop is built for **high value, zero software bloat, and instant results**—helping you punch above your weight, solve real operational problems on day one, and keep 100% of your data offline in Excel.
-
-If this free CVR workbook saves you hours and brings clarity to your month-end close, explore our full catalog of budget-friendly, one-time-purchase decision toolkits covering **5 core business domains**:
-
-* **Construction & Project Control:** Tender estimating, BOQ costing, progress tracking, variation control, and project profitability.
-
-* **Supply Chain & Procurement:** Inventory optimization, supplier risk & performance evaluation, ordering logic, and landed cost analysis.
-
-* **Cash Flow & Financial Management:** Rolling cash flow forecasting, working capital control, margin diagnostics, and payback analysis.
-
-* **Lean Manufacturing & Operations:** Production bottleneck analysis, OEE & downtime tracking, capacity planning, and waste reduction.
-
-* **Compliance & Risk Decisions:** Structured audit checklists, regulatory risk scoring, internal control workflows, and decision logs.
-
-> [**Download This Free Construction CVR & Accruals Workbook (\$0+ PWYW)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README)
-> [**Browse All Ready-to-Use Business Decision Toolkits at Theseus Workshop (theseusworkshop.com)**](https://theseusworkshop.com/)
-> [**View the Apache 2.0 Repository License**](LICENSE)
-
-## Technical Details & Formula Documentation
-
-### Workbook Architecture
-
-The workbook follows a four-layer architecture:
-
-| Layer | Sheet | Responsibility | 
-| ----- | ----- | ----- | 
-| Global control | `00_Global Parameters` | Cut-off date, currency, variation confidence factors, margin drift thresholds, accrual warning thresholds, claim follow-up threshold, and target margin | 
-| Data inputs | `01_Value & Variation Register` | Package baseline, certified value, and pending variation data | 
-| Data inputs | `02_Booked Cost Ledger` | Financial cost ledger records | 
-| Data inputs | `03_Site Accruals & CTC` | Site accrual liabilities and cost-to-complete estimates | 
-| Calculation engine | `04_Package CVR Engine` | Package-level revenue reconciliation, cost aggregation, EAC, profit, margin, drift, and status | 
-| Management output | `05_Profit Reality & Margin Drift Dashboard` | Project-level reconciliation, accrual health, and exception ranking | 
-| Action output | `06_Claims & Procurement Control Orders` | Claim follow-up and red-alert procurement/payment control instructions | 
+| Layer | Sheet | Primary Responsibility |
+| :--- | :--- | :--- |
+| **Global Control** | `00_Global Parameters` | 11 centralized parameters (`C4:C14`): currency symbol, cut-off date, financial variation factor, A/B/C confidence factors, yellow/red drift thresholds, accrual warning threshold, claim follow-up threshold, target gross margin |
+| **Data Inputs** | `01_Value & Variation Register` | Package baseline revenue/cost, certified value and dates, pending variations and A/B/C evidence levels |
+| **Data Inputs** | `02_Booked Cost Ledger` | Financial cost ledger records with posting date and business actual occurrence date |
+| **Data Inputs** | `03_Site Accruals & CTC` | Unbilled equipment hire, unsettled labor, QS subcontract valuation differences, and remaining CTC estimates |
+| **Calculation Engine** | `04_Package CVR Engine` | Dynamic unique package list, revenue reconciliation, cost/accrual aggregation, EAC, forecast profit/margin, margin drift, and alert status |
+| **Management Output** | `05_Profit Reality & Margin Drift Dashboard` | Book vs. CVR profit reconciliation, accrual health & project margin diagnostics, ranked non-normal exception matrix |
+| **Action Output** | `06_Claims & Procurement Control Orders` | High-value non-Level-A claim follow-up list and red-alert procurement/payment review instructions |
 
 #### Data Flow
 
-```
+```text
                    GLOBAL PARAMETERS
              Cut-off / Risk / Thresholds
                           |
@@ -205,505 +201,120 @@ The workbook follows a four-layer architecture:
           v                               v
    MANAGEMENT DASHBOARD           ACTION INSTRUCTION SHEETS
    Profit & Margin Drift          Claims / Procurement / Payment
-
 ```
 
-#### Reconciliation Logic
-
-The calculation engine uses package codes as the primary aggregation key.
-
-For each package, the model consolidates:
-
-1. Cut-off-valid certified revenue.
-
-2. Risk-adjusted pending variation revenue.
-
-3. Booked financial costs.
-
-4. Site accrual liabilities.
-
-5. Remaining cost to complete.
-
-The resulting EAC is compared with the risk-adjusted revenue forecast to derive package-level forecast profit and margin.
-
-### Three Traps That Catch Even Experienced Construction Managers
-
-#### Trap 1 — Treating Invoiced Costs as the Total Cost Incurred
-
-**Decision:** A project manager concludes that a subcontract package remains profitable because the booked ledger shows costs below the budget.
-
-**The hidden flaw:** Site labor, equipment hire, and completed subcontract work have already occurred but have not yet been invoiced or booked.
-
-**Illustration:**
-
-|  | Amount | 
-| ----- | ----- | 
-| Certified and reported revenue | 1,000,000 | 
-| Booked cost | 700,000 | 
-| Apparent profit | 300,000 | 
-| Unbilled site accruals | 180,000 | 
-| Actual incurred cost | 880,000 | 
-| Corrected incurred profit | 120,000 | 
-
-The apparent profit is overstated by 180,000 before even considering the remaining work.
-
-The financial ledger is not necessarily wrong. It is incomplete for project forecasting.
-
-The corrected approach is to reconcile ledger costs with operational liabilities at a common cut-off. Profitability should be assessed against costs already incurred, not only against invoices already processed.
-
-```
-Booked Cost = SUMIFS(Valid_Booked_Cost, Package_Code)
-
-Accruals = SUMIFS(Valid_Accruals, Package_Code)
-
-Actual Incurred Cost = Booked Cost + Accruals
-
-```
-
-The workbook implements this aggregation through dynamic-array outputs and package-level `SUMIFS` logic.
-
-#### Trap 2 — Treating Every Pending Variation as Fully Recoverable
-
-**Decision:** A project reports the full value of submitted variations as revenue.
-
-**The hidden flaw:** The variation may have incomplete evidence, unresolved pricing, disputed entitlement, or no formal instruction.
-
-A submitted claim is not equivalent to an approved or recoverable value.
-
-| Variation Evidence Status | Illustrative Confidence Factor | 
-| ----- | ----- | 
-| A — Complete evidence / strong instruction | 85% | 
-| B — Negotiation or partial supporting evidence | 50% | 
-| C — Disputed or weak evidence | 10% | 
-
-These are configurable assessment factors, not contractual approval probabilities or accounting standards.
-
-For example, a submitted variation of 200,000 assessed at Level B contributes 100,000 to the risk-adjusted revenue forecast under the default model.
-
-The corrected approach separates the submitted amount from the risk-adjusted amount. This makes the uncertainty visible and prevents a pending claim from automatically inflating forecast profit.
-
-```
-Risk-Adjusted Variation = Submitted Variation Amount * Confidence Factor
-
-```
-
-The confidence factor is assigned according to the selected variation evidence level.
-
-#### Trap 3 — Ignoring the Remaining Cost to Complete
-
-**Decision:** Management concludes that a package has acceptable profitability because the costs incurred so far are controlled.
-
-**The hidden flaw:** The remaining scope may still require significant expenditure, and current incurred cost does not represent final package cost.
-
-|  | Amount | 
-| ----- | ----- | 
-| Risk-adjusted revenue | 1,000,000 | 
-| Booked cost | 600,000 | 
-| Accruals | 100,000 | 
-| Incurred cost | 700,000 | 
-| Remaining CTC | 250,000 | 
-| Forecast EAC | 950,000 | 
-| Forecast profit | 50,000 | 
-
-The package has 300,000 of apparent profit when booked costs alone are deducted. After accruals and CTC, forecast profit is only 50,000.
-
-The corrected approach is to forecast the cost of completing the entire package. The commercial decision should be based on the final expected cost, not the cost accumulated to date.
-
-```
-EAC = Booked Cost + Accruals + CTC
-
-```
-
-### Example Scenario
-
-Consider a subcontract package with the following commercial position at the monthly cut-off:
-
-| Item | Amount | 
-| ----- | ----- | 
-| Baseline revenue | 1,200,000 | 
-| Baseline target cost | 1,050,000 | 
-| Certified revenue | 850,000 | 
-| Pending variations | 200,000 | 
-| Variation evidence level | B | 
-| Booked cost | 720,000 | 
-| Unbilled equipment and labor | 80,000 | 
-| QS subcontract valuation difference | 40,000 | 
-| Remaining CTC | 260,000 | 
-
-#### Step 1 — Establish the Baseline Margin
-
-The original target margin is based on the baseline contract value and target cost.
-
-The package baseline margin is 12.5%.
-
-#### Step 2 — Risk-Adjust Pending Variations
-
-The pending variation amount of 200,000 is assessed at Level B.
-
-Under the default 50% factor, the risk-adjusted variation value is 100,000.
-
-The risk-adjusted forecast revenue is:
-
-850,000 + 100,000 = 950,000
-
-#### Step 3 — Reconcile Incurred Cost
-
-Booked cost is 720,000.
-
-Site accruals include:
-
-* Equipment and labor: 80,000
-
-* QS subcontract valuation difference: 40,000
-
-Actual incurred cost is 840,000.
-
-#### Step 4 — Forecast Completion Cost
-
-The package's remaining CTC is 260,000.
-
-EAC is:
-
-840,000 + 260,000 = 1,100,000
-
-#### Step 5 — Assess Forecast Profitability
-
-| Metric | Amount | 
-| ----- | ----- | 
-| Risk-adjusted revenue | 950,000 | 
-| EAC | 1,100,000 | 
-| Forecast profit | \-150,000 | 
-| Forecast margin | \-15.8% | 
-| Baseline margin | 12.5% | 
-| Margin drift | \-28.3 percentage points | 
-
-The package is forecast to lose 150,000 under the current assumptions.
-
-The problem is not merely that the package is underperforming. The combination of incomplete variation recovery and forecast completion cost has moved the package materially below its original commercial target.
-
-The appropriate response is a commercial review, claim evidence follow-up, and cost-control intervention rather than continued reliance on the original budget margin.
+### Browser Trial Architecture vs. Excel Workbook
+
+The GitHub Pages trial (`https://hyvoid.github.io/construction-cvr-accruals-excel-template/`) provides a lightweight browser walkthrough demonstrating single-scenario accruals, variation weighting, and EAC mechanics. It does not replicate the seven-worksheet multi-package Excel architecture, cut-off date filtering across three ledgers, ranked margin-drift exception matrix, `06_Claims & Procurement Control Orders`, or offline `.xlsx` monthly archiving.
+
+### Illustrative Worked Example
+
+*The following scenario uses illustrative figures (not actual project results) to demonstrate package-level CVR reconciliation at a monthly cut-off:*
+
+| Input Item | Illustrative Amount |
+| :--- | ---: |
+| Baseline Contract Revenue | `1,200,000` |
+| Baseline Target Cost | `1,050,000` |
+| Certified Revenue (on or before cut-off) | `850,000` |
+| Pending Variations (Evidence Level `B`, default $50\%$) | `200,000` |
+| Booked Ledger Cost (valid business actual date) | `720,000` |
+| Unbilled Equipment & Labor Accruals | `80,000` |
+| QS Subcontract Valuation Difference | `40,000` |
+| Remaining Cost to Complete (CTC) | `260,000` |
+
+**Step-by-Step Reconciliation:**
+1. **Baseline Target Margin:** $(1{,}200{,}000 - 1{,}050{,}000) / 1{,}200{,}000 = 12.5\%$.
+2. **Risk-Adjusted CVR Revenue:** $850{,}000 + (200{,}000 \times 50\%) = 950{,}000$.
+3. **Actual Incurred Cost:** $720{,}000 + 80{,}000 + 40{,}000 = 840{,}000$.
+4. **Estimate at Completion (EAC):** $840{,}000 + 260{,}000 = 1{,}100{,}000$.
+5. **Forecast Profitability & Drift:**
+   - **Forecast CVR Profit:** $950{,}000 - 1{,}100{,}000 = -150{,}000$
+   - **Forecast CVR Margin:** $-150{,}000 / 950{,}000 = -15.8\%$
+   - **Margin Drift:** $-15.8\% - 12.5\% = -28.3\text{ percentage points}$ (triggers `RED ALERT - FREEZE PROCUREMENT`)
 
 ### Formula Reference
 
-The formulas below describe the workbook's calculation logic. Formula groups are organized by source sheet and calculation layer.
+#### 1. `00_Global Parameters` (`C4:C14`)
 
-#### Sheet 00 — Global Parameters
+| Cell | Parameter | Illustrative Default |
+| :--- | :--- | :--- |
+| `C4` | Currency Symbol | User-defined |
+| `C5` | Cut-off Date | `2026-10-31` |
+| `C6` | Financial Variation Recognition Factor | `100%` |
+| `C7` / `C8` / `C9` | Level A / B / C Variation Confidence Factors | `85%` / `50%` / `10%` |
+| `C10` / `C11` | Margin Drift Yellow / Red Thresholds | `-3.0%` / `-5.0%` |
+| `C12` | Accrual Warning Threshold | `15.0%` |
+| `C13` | Claim Follow-up Amount Threshold | `100,000` |
+| `C14` | Project Target Gross Margin | `12.0%` |
 
-The global parameter sheet contains 11 parameters, configured in `C4:C14`.
+#### 2. Input Sheets (`01`–`03`)
 
-| Cell | Parameter | Default | 
-| ----- | ----- | ----- | 
-| C4 | Currency Symbol | User-defined | 
-| C5 | Cut-off Date | 2026-10-31 | 
-| C6 | Financial Variation Recognition Factor | 100% | 
-| C7 | Level A Variation Factor | 85% | 
-| C8 | Level B Variation Factor | 50% | 
-| C9 | Level C Variation Factor | 10% | 
-| C10 | Margin Drift Yellow Threshold | \-3.0% | 
-| C11 | Margin Drift Red Threshold | \-5.0% | 
-| C12 | Accrual Warning Threshold | 15.0% | 
-| C13 | Claim Follow-up Amount Threshold | 100,000 | 
-| C14 | Project Target Gross Margin | 12.0% | 
-
-The parameter values are the central configuration source for the workbook.
-
-#### Sheet 01 — Value & Variation Register
-
-##### Cut-off Valid Certified Revenue
-
-Starting cell: `J5`
-
-```
+```excel
+' 01_Value & Variation Register
+' J5 (Cut-off Valid Certified Revenue):
 =IF(A5:A5000="", "", IF(G5:G5000<='00_Global Parameters'!$C$5, F5:F5000, 0))
-
-```
-
-Only certified value associated with dates on or before the monthly cut-off is recognized.
-
-##### Variation Confidence Factor
-
-Starting cell: `K5`
-
-```
+' K5 (Variation Confidence Factor):
 =IF(A5:A5000="", "", IF(I5:I5000="A", '00_Global Parameters'!$C$7, IF(I5:I5000="B", '00_Global Parameters'!$C$8, '00_Global Parameters'!$C$9)))
-
-```
-
-The confidence factor is assigned according to the variation evidence level.
-
-##### Risk-Adjusted Variation Value
-
-Starting cell: `L5`
-
-```
+' L5 (Risk-Adjusted Variation Value):
 =IF(A5:A5000="", "", H5:H5000 * K5#)
-
-```
-
-##### Financially Recognized Pending Variation
-
-Starting cell: `M5`
-
-```
+' M5 (Comparison Financially Recognized Pending Variation):
 =IF(A5:A5000="", "", H5:H5000 * '00_Global Parameters'!$C$6)
 
+' 02_Booked Cost Ledger (filtered by Business Actual Date in Col C)
+' G5: =IF(A5:A5000="", "", IF(C5:C5000<='00_Global Parameters'!$C$5, "Included", "Excluded - Future Period"))
+' H5: =IF(A5:A5000="", "", IF(C5:C5000<='00_Global Parameters'!$C$5, F5:F5000, 0))
+
+' 03_Site Accruals & CTC (Equipment D + Labor E + QS Variance F; CTC in G)
+' H5: =IF(A5:A5000="", "", IF(C5:C5000<='00_Global Parameters'!$C$5, "Included", "Excluded - Future Period"))
+' I5: =IF(A5:A5000="", "", IF(C5:C5000<='00_Global Parameters'!$C$5, D5:D5000 + E5:E5000 + F5:F5000, 0))
+' J5: =IF(A5:A5000="", "", IF(C5:C5000<='00_Global Parameters'!$C$5, G5:G5000, 0))
 ```
 
-This column reproduces the traditional full-recognition treatment under the configured financial variation factor. It is used as a comparison benchmark, not as an assertion of compliance with any particular accounting standard.
+#### 3. `04_Package CVR Engine`
 
-#### Sheet 02 — Booked Cost Ledger
-
-##### Cut-off Classification
-
-Starting cell: `G5`
-
-```
-=IF(A5:A5000="", "", IF(C5:C5000<='00_Global Parameters'!$C$5, "Included", "Excluded - Future Period"))
-
-```
-
-##### Cut-off Valid Booked Cost
-
-Starting cell: `H5`
-
-```
-=IF(A5:A5000="", "", IF(C5:C5000<='00_Global Parameters'!$C$5, F5:F5000, 0))
-
-```
-
-The workbook filters costs using the business actual occurrence date, rather than relying exclusively on the invoice posting date.
-
-#### Sheet 03 — Site Accruals & CTC
-
-##### Accrual Cut-off Classification
-
-Starting cell: `H5`
-
-```
-=IF(A5:A5000="", "", IF(C5:C5000<='00_Global Parameters'!$C$5, "Included", "Excluded - Future Period"))
-
-```
-
-##### Valid Site Accruals
-
-Starting cell: `I5`
-
-```
-=IF(A5:A5000="", "", IF(C5:C5000<='00_Global Parameters'!$C$5, D5:D5000 + E5:E5000 + F5:F5000, 0))
-
-```
-
-Accruals include:
-
-* Unbilled equipment hire.
-
-* Unsettled labor hours.
-
-* QS-approved subcontract valuation differences.
-
-##### Valid Cost to Complete
-
-Starting cell: `J5`
-
-```
-=IF(A5:A5000="", "", IF(C5:C5000<='00_Global Parameters'!$C$5, G5:G5000, 0))
-
-```
-
-The CTC estimate is taken from the current assessment record associated with the cut-off.
-
-#### Sheet 04 — Package CVR Engine
-
-##### 1. Unique Package Codes
-
-Starting cell: `A5`
-
-```
+```excel
+' A5 (Unique Package Codes):
 =UNIQUE(TOCOL('01_Value & Variation Register'!A5:A5000, 1))
 
-```
-
-##### 2. Package Name
-
-Starting cell: `B5`
-
-```
+' B5 (Package Name):
 =XLOOKUP(A5#, '01_Value & Variation Register'!A5:A5000, '01_Value & Variation Register'!B5:B5000, "")
 
-```
-
-##### 3. Baseline Target Margin
-
-Starting cell: `C5`
-
-```
+' C5 (Baseline Target Margin):
 =LET(
     rev, SUMIFS('01_Value & Variation Register'!D5:D5000, '01_Value & Variation Register'!A5:A5000, A5#),
     cost, SUMIFS('01_Value & Variation Register'!E5:E5000, '01_Value & Variation Register'!A5:A5000, A5#),
     IF(rev=0, 0, (rev - cost) / rev)
 )
 
-```
+' D5 (Financially Reported Revenue) & E5 (Risk-Adjusted CVR Revenue):
+=SUMIFS('01_Value & Variation Register'!J5#, '01_Value & Variation Register'!A5:A5000, A5#) + SUMIFS('01_Value & Variation Register'!M5#, '01_Value & Variation Register'!A5:A5000, A5#)
+=SUMIFS('01_Value & Variation Register'!J5#, '01_Value & Variation Register'!A5:A5000, A5#) + SUMIFS('01_Value & Variation Register'!L5#, '01_Value & Variation Register'!A5:A5000, A5#)
 
-##### 4. Financially Reported Revenue
-
-Starting cell: `D5`
-
-```
-=SUMIFS('01_Value & Variation Register'!J5#, '01_Value & Variation Register'!A5:A5000, A5#)
-+ SUMIFS('01_Value & Variation Register'!M5#, '01_Value & Variation Register'!A5:A5000, A5#)
-
-```
-
-This reproduces the comparison revenue measure based on cut-off valid certified value and configured financial variation recognition.
-
-##### 5. Risk-Adjusted CVR Revenue
-
-Starting cell: `E5`
-
-```
-=SUMIFS('01_Value & Variation Register'!J5#, '01_Value & Variation Register'!A5:A5000, A5#)
-+ SUMIFS('01_Value & Variation Register'!L5#, '01_Value & Variation Register'!A5:A5000, A5#)
-
-```
-
-##### 6. Booked Cost
-
-Starting cell: `F5`
-
-```
+' F5 (Booked Cost), G5 (Accruals), H5 (Incurred Cost), I5 (CTC), J5 (EAC):
 =SUMIFS('02_Booked Cost Ledger'!H5#, '02_Booked Cost Ledger'!D5:D5000, A5#)
-
-```
-
-##### 7. Accruals
-
-Starting cell: `G5`
-
-```
 =SUMIFS('03_Site Accruals & CTC'!I5#, '03_Site Accruals & CTC'!B5:B5000, A5#)
-
-```
-
-##### 8. Actual Incurred Cost
-
-Starting cell: `H5`
-
-```
 =F5# + G5#
-
-```
-
-##### 9. Cost to Complete
-
-Starting cell: `I5`
-
-```
 =SUMIFS('03_Site Accruals & CTC'!J5#, '03_Site Accruals & CTC'!B5:B5000, A5#)
-
-```
-
-##### 10. Estimate at Completion
-
-Starting cell: `J5`
-
-```
 =H5# + I5#
 
-```
-
-##### 11. Financially Reported Profit
-
-Starting cell: `K5`
-
-```
+' K5 (Book Profit), L5 (CVR Profit), M5 (CVR Margin), N5 (Margin Drift), O5 (Control Status):
 =D5# - F5#
-
-```
-
-This comparison profit is based on financially recognized revenue and booked costs only.
-
-##### 12. Forecast CVR Profit
-
-Starting cell: `L5`
-
-```
 =E5# - J5#
-
-```
-
-##### 13. Forecast CVR Margin
-
-Starting cell: `M5`
-
-```
 =IF(E5#=0, 0, L5# / E5#)
-
-```
-
-##### 14. Margin Drift
-
-Starting cell: `N5`
-
-```
 =M5# - C5#
-
-```
-
-Margin drift is expressed as a difference in percentage points between the forecast margin and the original target margin.
-
-##### 15. Package Control Status
-
-Starting cell: `O5`
-
-```
 =IF(N5#<='00_Global Parameters'!$C$11, "RED ALERT - FREEZE PROCUREMENT", IF(N5#<='00_Global Parameters'!$C$10, "YELLOW ALERT - MARGIN DECLINE", "NORMAL"))
-
 ```
 
-The package status is driven by the configured red and yellow margin drift thresholds.
+#### 4. `05_Profit Reality & Margin Drift Dashboard` & `06_Claims & Procurement Control Orders`
 
-#### Sheet 05 — Profit Reality & Margin Drift Dashboard
-
-##### 1. Total Financially Reported Profit
-
-Starting cell: `C5`
-
-```
+```excel
+' 05_Dashboard — Book Profit (C5), CVR Profit (C6), Adjustment Gap (C7), Warning (D7)
 =SUM('04_Package CVR Engine'!K5#)
-
-```
-
-##### 2. Total Forecast CVR Profit
-
-Starting cell: `C6`
-
-```
 =SUM('04_Package CVR Engine'!L5#)
-
-```
-
-##### 3. Profit Adjustment Difference
-
-Starting cell: `C7`
-
-```
 =C5-C6
-
-```
-
-Management warning summary in `D7`:
-
-```
 ="Warning: Reported profit exceeds the CVR forecast by "&'00_Global Parameters'!$C$4&TEXT(C7,"#,##0.00")&", primarily due to incomplete accruals and variation recognition assumptions."
 
-```
-
-##### 4. Accrual Health and Margin Diagnostic
-
-Starting cell: `C8`
-
-```
+' 05_Dashboard — Accrual Health & Margin Diagnostic (C8)
 =LET(
     accr_rate, SUM('04_Package CVR Engine'!G5#) / SUM('04_Package CVR Engine'!H5#),
     real_gpm, SUM('04_Package CVR Engine'!L5#) / SUM('04_Package CVR Engine'!E5#),
@@ -712,286 +323,111 @@ Starting cell: `C8`
     accr_msg & " | " & gpm_msg
 )
 
-```
-
-This formula evaluates accrual ratio and overall forecast gross margin against the configured thresholds.
-
-##### 5. Margin Drift Exception Matrix
-
-Starting cell: `A12`
-
-```
+' 05_Dashboard — Sorted Margin Drift Exception Matrix (A12)
 =SORT(
     FILTER(
         '04_Package CVR Engine'!A5:O5000,
-        ('04_Package CVR Engine'!A5:A5000<>"")*
-        ('04_Package CVR Engine'!O5:O5000<>"NORMAL"),
+        ('04_Package CVR Engine'!A5:A5000<>"")*('04_Package CVR Engine'!O5:O5000<>"NORMAL"),
         "All packages are currently within control thresholds"
     ),
-    14,
-    1
+    14, 1
 )
 
-```
-
-Packages with non-normal control status are filtered and ranked by margin drift.
-
-#### Sheet 06 — Claims & Procurement Control Orders
-
-##### 1. Claim Follow-up List
-
-Starting cell: `A5`
-
-```
+' 06_Control Orders — Claim Follow-up List (A5) & Red Alert List (G5)
 =FILTER(
     CHOOSECOLS('01_Value & Variation Register'!A5:I5000, 1, 2, 8, 9),
-    ('01_Value & Variation Register'!A5:A5000<>"")*
-    ('01_Value & Variation Register'!H5:H5000>='00_Global Parameters'!$C$13)*
-    ('01_Value & Variation Register'!I5:I5000<>"A"),
+    ('01_Value & Variation Register'!A5:A5000<>"")*('01_Value & Variation Register'!H5:H5000>='00_Global Parameters'!$C$13)*('01_Value & Variation Register'!I5:I5000<>"A"),
     "No claims meet the follow-up threshold"
 )
 
-```
-
-The list identifies variations meeting the amount threshold but lacking Level A evidence.
-
-##### 2. Claim Evidence Action Instruction
-
-Starting cell: `E5`
-
-```
-=LET(
-    pkg_codes, INDEX(A5#, 0, 1),
-    IF(pkg_codes="No claims meet the follow-up threshold", "No claim follow-up required",
-        "【Claim Follow-up】Commercial/QS team to complete supporting site records, signed instructions, and evidence for package "&pkg_codes&" within the current reporting cycle. Submitted variation amount: "&'00_Global Parameters'!$C$4&TEXT(INDEX(A5#, 0, 3),"#,##0.00")&". Evidence level: "&INDEX(A5#, 0, 4)&". Do not treat the full amount as confirmed revenue until entitlement and valuation are supported."
-    )
-)
-
-```
-
-##### 3. Red Alert Procurement Control List
-
-Starting cell: `G5`
-
-```
 =FILTER(
     CHOOSECOLS('04_Package CVR Engine'!A5:O5000, 1, 2, 12, 14),
-    ('04_Package CVR Engine'!A5:A5000<>"")*
-    ('04_Package CVR Engine'!N5:N5000<='00_Global Parameters'!$C$11),
+    ('04_Package CVR Engine'!A5:A5000<>"")*('04_Package CVR Engine'!N5:N5000<='00_Global Parameters'!$C$11),
     "No package has reached the red alert threshold"
 )
-
 ```
 
-##### 4. Procurement and Payment Control Instruction
+*(Action instructions in `E5` and `K5` on `06_Claims & Procurement Control Orders` wrap `INDEX(A5#, 0, ...)` and `XLOOKUP()` in `LET()` to produce structured commercial review prompts.)*
 
-Starting cell: `K5`
+### Validation Rules & Design Integrity Cross-Check
 
-```
-=LET(
-    red_codes, INDEX(G5#, 0, 1),
-    sub_name, XLOOKUP(red_codes, '01_Value & Variation Register'!A5:A5000, '01_Value & Variation Register'!C5:C5000, "Unknown Subcontractor"),
-    IF(red_codes="No package has reached the red alert threshold", "Procurement and payment release remain subject to normal review",
-        "【RED ALERT CONTROL】Freeze new procurement and equipment hire commitments for package "&red_codes&" (Subcontractor: "&sub_name&"). Review payment against verified valuation and approved obligations. Require a package cost review before releasing additional discretionary commitments."
-    )
-)
+* **Key Input Rules:** Package Codes must match identically across `01`, `02`, and `03`; all dates (Cut-off, Certification Date, Posting Date, Business Actual Date, Accrual Date) must be valid Excel dates (not text); Variation Level must be `A`, `B`, or `C`; all revenue, cost, accrual, and CTC fields must be numeric; dynamic spill areas must remain unobstructed; Excel calculation mode should stay set to **Automatic**.
+* **Specification Mapping Check:** Design cross-check maps **26 input fields**, **33 key output fields**, **11 global parameters**, **15 CVR engine output columns**, **5 dashboard output groups**, and **4 action-sheet output groups** (design-level mapping verification; always test your own populated project file before relying on outputs).
 
-```
+### Monthly Operating Procedure & Data Maintenance
 
-The control output is a management action recommendation. It is not a legal determination, contractual suspension instruction, or substitute for approved procurement and payment procedures.
+1. Update the monthly **Cut-off Date** and review thresholds in `00_Global Parameters`.
+2. Paste values into `01_Value & Variation Register` (QS valuations & variations), `02_Booked Cost Ledger` (finance ledger exports), and `03_Site Accruals & CTC` (site accruals & remaining CTC). Do not overwrite calculated columns.
+3. Verify cut-off classification columns in Sheets `02` and `03` to confirm future-period records are excluded.
+4. Review `04_Package CVR Engine` for package EAC, forecast margin, and drift status.
+5. Review `05_Profit Reality & Margin Drift Dashboard` for profit reconciliation, accrual health, and exception rankings.
+6. Review `06_Claims & Procurement Control Orders` and validate all proposed commercial/payment actions against contracts and company approval procedures before issuing instructions.
 
-### Validation Rules
+*Adding a new trade package:* Add its Package Code and Name in `01_Value & Variation Register`; `04_Package CVR Engine` incorporates it automatically via `UNIQUE(TOCOL(...))`.
 
-| Field / Area | Rule | Error Behavior | 
-| ----- | ----- | ----- | 
-| Package Code | Must match the package identifier used throughout the workbook | Unmatched codes may not aggregate correctly | 
-| Package Name | Should remain consistent with the package code | Duplicate or inconsistent descriptions can create ambiguity | 
-| Baseline Revenue | Numeric value | Non-numeric values prevent correct margin calculations | 
-| Baseline Cost | Numeric value | Non-numeric values prevent correct margin calculations | 
-| Certified Revenue | Numeric value with a valid certification date | Invalid dates or values may be excluded or misclassified | 
-| Certification Date | Must be a valid Excel date | Cut-off calculation may fail if stored as text | 
-| Variation Amount | Numeric value | Text-formatted amounts may cause calculation errors | 
-| Variation Level | A, B, or C | Invalid classifications can cause incorrect confidence-factor assignment | 
-| Financial Posting Date | Valid date | Invalid date formats can disrupt transaction records | 
-| Business Actual Date | Valid date | Cut-off classification relies on this field | 
-| Package Code in Cost Ledger | Must correspond to an existing package code | Cost may not aggregate to the intended package | 
-| Accrual Date | Valid date | Cut-off logic may fail if date is stored as text | 
-| Equipment Accrual | Numeric value | Text-formatted amounts may cause calculation errors | 
-| Labor Accrual | Numeric value | Text-formatted amounts may cause calculation errors | 
-| QS Valuation Difference | Numeric value | Text-formatted amounts may cause calculation errors | 
-| CTC Estimate | Numeric value | Non-numeric values can prevent EAC calculation | 
-| Cut-off Date | Valid date in global parameters | All date-based reconciliation outputs depend on this date | 
-| Currency Symbol | Text symbol configured by the user | Numeric formats may need manual synchronization | 
-| Dynamic Array Output Areas | No manually entered values inside spill ranges | Blocked ranges may trigger `#SPILL!` | 
-| Excel Calculation Mode | Automatic calculation recommended | Manual mode may leave outputs stale | 
-| Variation Confidence Factors | Configured numeric percentages | Changes affect risk-adjusted revenue | 
-| Margin Drift Thresholds | Configured numeric percentages | Changes affect package alerts and procurement output | 
-| Claim Threshold | Numeric amount | Changes affect claim follow-up filtering | 
-| Target Margin | Numeric percentage | Changes affect project-level health assessment | 
+### Compatibility, Scale & Troubleshooting
 
-### Workbook Integrity Check
+* **Required Spreadsheet Environment:** **Microsoft 365**, **Excel 2024**, or **Excel for the Web** (or a compatible WPS version supporting `TOCOL()` and `CHOOSECOLS()`). Excel 2016, Excel 2019, and perpetual Excel 2021 (which lacks native `TOCOL` and `CHOOSECOLS`) are not compatible. Zero VBA macros (`.xlsx`).
+* **Formula Capacity:** Default source ranges cover up to **5,000 rows** (`5:5000`); administrators can extend ranges (recommended routine volume below **50,000 rows** per table).
+* **`#SPILL!` errors:** Clear blocking text, spaces, or merged cells inside the highlighted spill range without deleting the anchor formula.
+* **Costs do not aggregate:** Verify Business Actual Date is on or before Cut-off Date, Package Code matches `01_Value & Variation Register`, amounts/dates are not stored as text, and calculation mode is Automatic.
+* **`#VALUE!` errors after import:** Convert text-formatted numbers or dates from ERP exports into valid numeric/date formats using Paste Values.
+* **Currency symbol mismatch:** Updating `00_Global Parameters!C4` updates text prompts/labels; synchronize Excel number-format currency symbols on monetary columns if switching project currencies.
 
-The implementation specification includes a cross-validation review of the architecture and data dictionary.
+</details>
 
-| Validation | Expected | Result | 
-| ----- | ----- | ----- | 
-| Input fields | 26 | Fully mapped | 
-| Key output fields | 33 | Fully mapped | 
-| Global parameter references | 11 | Mapped to calculation or presentation outputs | 
-| Package CVR engine | 15 output columns | Fully mapped | 
-| Dashboard | 5 key output groups | Fully mapped | 
-| Action sheets | 4 key output groups | Fully mapped | 
+---
 
-The design specification reports the cross-validation as complete. This is a design-level mapping review, not a claim that every deployed workbook instance has been independently tested.
+## Questions, Feedback & Ongoing Product Updates
 
-## Monthly Operating Procedure
+Because this workbook is released as **Free Early Access**, practical QS and project-team feedback is especially valuable for catching edge cases and refining future revisions. Use the channels below:
 
-### Step 1 — Update the Cut-off and Parameters
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or calculation issue:** [Open the bug report form](https://github.com/HyVoid/construction-cvr-accruals-excel-template/issues/new?template=bug-report.yml) *(include your workbook version, Excel version, affected worksheet or formula, expected vs. actual result, and reproducible steps)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-Open `00_Global Parameters`.
+*Privacy & data handling reminder: Share synthetic or adequately de-identified examples only. Do not publish raw workbooks, live client contracts, subcontractor pricing, interim valuation certificates, disputed claim correspondence, personal email addresses, or confidential project margins in public GitHub issues or discussions. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—use synthetic data whenever uncertain.*
 
-Update the monthly cut-off date and confirm the currency symbol. Review variation confidence factors and alert thresholds if the commercial control policy has changed.
+---
 
-### Step 2 — Update the Source Records
+## About Theseus Workshop
 
-Update the following sheets:
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-* `01_Value & Variation Register` — QS updates certified value, pending variations, and evidence level.
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools across **Construction & Project Control, Supply Chain & Procurement, Cash Flow & Financial Management, Lean Manufacturing, and Compliance**. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-* `02_Booked Cost Ledger` — finance imports the relevant cost transactions.
+- **Get this Free Early Access workbook (`$0+` PWYW):** [Construction Monthly CVR & Accruals Excel Workbook](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com/)
 
-* `03_Site Accruals & CTC` — site and commercial teams update unbilled liabilities and remaining completion cost.
+### Companion Tools
 
-### Step 3 — Review Cut-off Classification
+If your monthly CVR process connects to tender estimating, AIA cost tracking, BOQ takeoffs, or full project progress control, these adjacent tools cover related construction workflows:
 
-Check the cut-off classification outputs in the booked cost and accrual sheets.
+- [**construction-estimating**](https://github.com/HyVoid/construction-estimating) — Standardizes construction tender estimating and turns completed estimates into reusable cost libraries.
+- [**AIA-Construction-Estimating**](https://github.com/HyVoid/AIA-Construction-Estimating) — Compares construction estimates against actual costs throughout project delivery using AIA-standard formats.
+- [**construction-project-management**](https://github.com/HyVoid/construction-project-management) — Integrates budgets, change orders, progress billing, and cash flow into one construction project control framework.
+- [**Residential-Construction-Estimating**](https://github.com/HyVoid/Residential-Construction-Estimating) — Estimates residential construction costs from BOQ takeoffs and rates while tracking approved budgets against actual spending.
+- [**tunnel-cost-estimating**](https://github.com/HyVoid/tunnel-cost-estimating) — Estimates drill-and-blast tunnel excavation, support, equipment, and labor requirements into a complete project cost and BOQ.
 
-Confirm that transactions beyond the reporting cut-off are excluded and that the business actual dates reflect the correct reporting period.
-
-### Step 4 — Review the Package CVR Engine
-
-Open `04_Package CVR Engine`.
-
-Check the package list, incurred cost, EAC, forecast profit, forecast margin, and margin drift status.
-
-### Step 5 — Review Management Outputs
-
-Open `05_Profit Reality & Margin Drift Dashboard`.
-
-Review the reconciliation difference, accrual health, project-level forecast margin, and exception ranking.
-
-### Step 6 — Issue Follow-up Actions
-
-Open `06_Claims & Procurement Control Orders`.
-
-Review the claim follow-up list and red alert procurement list. Validate the proposed actions against contracts, site records, procurement policies, and payment approval procedures before issuing formal instructions.
-
-## Data Maintenance
-
-### Adding New Transactions
-
-Add records in the designated input areas of Sheets 01, 02, and 03.
-
-Paste values into the input areas. Do not manually fill calculation columns.
-
-### Adding a New Package
-
-Add the package code and name in the Value & Variation Register.
-
-The package code is automatically incorporated into the CVR engine through the dynamic unique package list.
-
-### Changing Commercial Thresholds
-
-Adjust the global parameter values.
-
-The workbook recalculates the variation adjustment, margin drift classification, dashboard outputs, and action lists.
-
-## Requirements & Limitations
-
-* **Business scope:** Package-based construction projects with progress valuation, subcontracting, cost accumulation, variation management, and completion cost forecasting.
-
-* **Aggregation level:** Package-level reconciliation.
-
-* **Formula capacity:** Default source ranges cover up to 5,000 rows. Administrators can extend ranges if required.
-
-* **Recommended operational data volume:** The implementation specification recommends keeping individual transaction tables below 50,000 rows for routine operation, with expansion up to 100,000 rows depending on workbook performance and formula adjustments.
-
-* **Required spreadsheet environment:** Microsoft 365, Excel 2021, Excel 2024, or a compatible version of WPS supporting the dynamic-array functions used in the workbook.
-
-* **Unsupported versions:** Excel 2016 and Excel 2019 or earlier are not supported by the dynamic-array implementation.
-
-* **Collaboration:** During monthly reconciliation, avoid simultaneous edits to dynamic spill areas. A controlled single-editor workflow is recommended during close.
-
-* **Accounting and contractual judgment:** Risk factors are configurable management assumptions. They do not replace accounting policy, contractual entitlement assessment, formal variation approval, or professional judgment.
-
-* **Procurement and payment control:** The generated freeze or review instructions are management-control outputs. Formal actions must be reviewed against contractual obligations and internal authority.
-
-### Troubleshooting
-
-#### `#SPILL!` Errors
-
-A dynamic array may be blocked by existing content or merged cells.
-
-1. Select the cell displaying `#SPILL!`.
-
-2. Identify the obstructed spill range.
-
-3. Clear the blocking cells or remove incompatible merged cells.
-
-4. Confirm the output expands normally.
-
-#### Cost Data Does Not Aggregate
-
-Check:
-
-* Whether the transaction date falls after the cut-off.
-
-* Whether the package code matches the register.
-
-* Whether amounts or dates are stored as text.
-
-* Whether Excel calculation mode is set to Automatic.
-
-#### `#VALUE!` Errors After Import
-
-External accounting exports may contain text-formatted numbers or dates.
-
-Convert affected values to numeric/date formats and use paste-values workflows where appropriate.
-
-#### Currency Symbol Does Not Match
-
-Changing the currency symbol parameter does not necessarily change every Excel cell's number-format attributes.
-
-If the project changes currency, synchronize the numeric display formats across the relevant monetary columns.
-
-## More Plug-and-Play Toolkits From Theseus Workshop
-
-Looking to simplify more commercial, project, or operational workflows without enterprise software bloat? Explore our open repositories on [GitHub (HyVoid)](https://github.com/HyVoid) alongside our full cross-industry catalog (**Construction, Supply Chain, Cash Flow, Lean Manufacturing, and Compliance**) on [theseusworkshop.com](https://theseusworkshop.com/):
-
-* [Construction Estimating](https://github.com/HyVoid/construction-estimating) — Standardize construction tender estimating and transform completed estimates into reusable cost libraries.
-
-* [AIA Construction Estimating Cost Tracking Workbook](https://github.com/HyVoid/AIA-Construction-Estimating) — Compare construction estimates against actual costs throughout project delivery using AIA-standard formats.
-
-* [Construction Project Management Excel](https://github.com/HyVoid/construction-project-management) — Integrate budgets, change orders, progress billing, and cash flow into a single construction project control framework.
-
-* [Residential BOQ Template](https://github.com/HyVoid/Residential-Construction-Estimating) — Estimate residential construction costs from BOQ takeoffs and rates while tracking approved budgets against actual spending.
-
-* [Tunnel Drill and Blast Cost Estimation BOQ Engine](https://github.com/HyVoid/tunnel-cost-estimating) — Estimate drill-and-blast tunnel excavation, drilling, blasting, support, equipment, and labour requirements into a complete project cost and BOQ.
-
-* [DIN 743 Shaft Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations) — Apply DIN 743 shaft calculation standards to engineering design decisions.
-
-Built to put senior-level analytical power into practical, cost-friendly Excel tools—so small and midsize teams can achieve big results without paying for software complexity they never use.
+---
 
 ## License
 
-This project is licensed under the **Apache License 2.0**.
+The files in this repository are licensed under the **Apache License 2.0**.
 
-See the [LICENSE](LICENSE) file for details.
+See the [LICENSE](LICENSE) file for the complete license text. You are free to use, modify, and distribute repository materials covered by this license in accordance with its terms. If packaged Excel deliverables downloaded via external store listings specify additional or separate terms, refer to the license documentation included with that package.
 
-## Questions, Feedback & Product Updates
+---
 
-- **Ideas:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Bug reports:** [Open the bug report form](https://github.com/HyVoid/construction-cvr-accruals-excel-template/issues/new?template=bug-report.yml)
+## Stay Connected with Theseus Workshop
 
-Please use synthetic or adequately de-identified examples in public issues and discussions.
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your project cost reviews clearer, smoother, and more rewarding.
