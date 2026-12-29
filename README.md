@@ -6,11 +6,11 @@
 
 A **Free Early Access (`$0+` Pay What You Want) Monthly Construction Cost Value Reconciliation (CVR) and Site Accruals Excel Workbook (`.xlsx`)** built for SMB contractors, Quantity Surveyors (QS), project managers, site engineers, and project accountants. It reconciles certified interim valuations, evidence-weighted pending variations, booked accounts-payable (AP) ledger costs, unbilled site accruals, and remaining Cost to Complete (CTC) to calculate package-level **Estimate at Completion (EAC)**, forecast margin drift, and prioritized commercial control actions inside one offline workbook.
 
-> **Early Access Free Release (`$0+` Pay What You Want):** The full, unlocked 7-worksheet Excel workbook is currently available completely free during Early Access—enter **`$0`** on the store page to download it locally (or optionally contribute what you want to support development). Because this is an Early Access release, real-world QS and project feedback directly informs upcoming refinements.
+> **Early Access Free Release (`$0+` Pay What You Want):** The full, unlocked 7-worksheet Excel workbook is currently available completely free during Early Access—enter **`$0`** in the Workshop to download it locally (or optionally contribute what you want to support development). Because this is an Early Access release, real-world QS and project feedback directly informs upcoming refinements.
 
-**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/construction-cvr-accruals-excel-template/) — Explore a representative single-scenario CVR and accruals workflow in your browser to see how variation weighting, site accruals, and EAC interact. This browser trial demonstrates the problem-solving logic; it does not include the full seven-worksheet Excel architecture, multi-package consolidation, or prioritized claims and procurement control sheets.
+**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/construction-cvr-accruals-excel-template/). Explore a representative single-scenario CVR and accruals workflow in your browser to see how variation weighting, site accruals, and EAC interact. This browser trial demonstrates the problem-solving logic; it does not include the full seven-worksheet Excel architecture, multi-package consolidation, or prioritized claims and procurement control sheets.
 
-**Use the Excel workbench (Free Early Access):** [Get the Monthly Construction CVR & Accruals Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README) — Enter `$0` to download the complete offline `.xlsx` file, paste your project ledgers and QS valuation schedules locally, and archive monthly CVR packs across multiple projects.
+**Use the Excel workbench (Free Early Access):** [Get the Monthly Construction CVR & Accruals Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README). Enter `$0` to download the complete offline `.xlsx` file, paste your project ledgers and QS valuation schedules locally, and archive monthly CVR packs across multiple projects.
 
 ---
 
@@ -31,7 +31,7 @@ The **Browser Demo** (hosted via GitHub Pages) is a lightweight trial experience
 | **Claims & Procurement Control Orders** | — | Dedicated `06_Claims & Procurement Control Orders` listing high-value unsubstantiated claims and red-alert packages |
 | **Formula Transparency & Macro-Free Design** | Fixed web interface | Inspectable native modern Excel formulas (`UNIQUE`, `TOCOL`, `CHOOSECOLS`, `FILTER`, `SORT`, `LET`, `XLOOKUP`, `SUMIFS`); zero VBA macros |
 
-*Alternative Access Note: If store checkout is inconvenient, you can request access instructions through [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) (please avoid posting personal email addresses or confidential project details in public threads). Note that importing the workbook into Google Sheets may render certain modern dynamic-array functions (`TOCOL`, `CHOOSECOLS`, `LET`) differently—open the `.xlsx` file in Microsoft Excel for full functionality.*
+*Alternative Access Note: Prefer a Google Sheets copy? Request access instructions through [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) (please avoid posting personal email addresses or confidential project details in public threads). Note that importing the workbook into Google Sheets may render certain modern dynamic-array functions (`TOCOL`, `CHOOSECOLS`, `LET`) differently—open the `.xlsx` file in Microsoft Excel for full functionality.*
 
 ---
 
@@ -393,12 +393,13 @@ Because this workbook is released as **Free Early Access**, practical QS and pro
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools across **Construction & Project Control, Supply Chain & Procurement, Cash Flow & Financial Management, Lean Manufacturing, and Compliance**. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this Free Early Access workbook (`$0+` PWYW):** [Construction Monthly CVR & Accruals Excel Workbook](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com/)
+- **Get this workbook (Free / Pay What You Want):** [View Construction Monthly CVR & Accruals Workbook in the Workshop](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -420,14 +421,19 @@ See the [LICENSE](LICENSE) file for the complete license text. You are free to u
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View Construction Monthly CVR & Accruals Workbook in the Workshop](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=GitHub%20README) to inspect workbook previews and download the unlocked, macro-free Excel workbook (Free / Pay What You Want).
+2. **Read the logic behind the numbers:** [Explore Construction & Project Controls in the Journal](https://blog.theseusworkshop.com/solutions/construction-project-controls) for operational guides on scheduling rules, progress measurement, and construction cash curves.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your project cost reviews clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
